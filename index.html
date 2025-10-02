@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños</title>
+  <style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: url('https://images2.alphacoders.com/546/546340.jpg') 
+        no-repeat center center fixed;
+        background-size: cover;
+        overflow: hidden;
+    }
+
+    .texto {
+      position: absolute;
+      top: 40%;
+      left: -200px;
+      font-size: 3em;
+      font-weight: bold;
+      color: #ff4081;
+      animation: correr 6s linear infinite;
+    }
+
+    .dino {
+      position: absolute;
+      top: 40%;
+      left: -300px;
+      width: 120px;
+      animation: perseguir 6s linear infinite;
+    }
+
+    @keyframes correr {
+      0% { left: -200px; }
+      100% { left: 110%; }
+    }
+
+    @keyframes perseguir {
+      0% { left: -300px; }
+      100% { left: 100%; }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: url('https://i.pinimg.com/originals/13/ed/59/13ed59173831ab79edf8c9567134dd67.jpg') 
+        no-repeat center center fixed;
+        background-size: cover;
+        overflow: hidden;
+      }
+
+      .texto {
+        font-size: 2em; /* más pequeño en móviles */
+        color: #ffffff; /* texto blanco para resaltar en la imagen */
+      }
+
+      .dino {
+        width: 90px; /* dinosaurio un poco más pequeño en móviles */
+      }
+    }
+  </style>
+</head>
+<body>
+  <img src="https://i.gifer.com/RxID.gif" class="dino" alt="dino">
+  <div class="texto">¡Feliz Cumpleaños!</div>
+</body>
+</html>
